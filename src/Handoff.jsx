@@ -66,7 +66,7 @@ function Icon({ name, size = 22, strokeWidth = 1.8 }) {
   return <svg {...common}>{paths[name] || paths.microphone}</svg>
 }
 
-const EMPLOYEE_NAMES = ['Carla', 'Anoushka', 'Chloe', 'Medina', 'Parul', 'Nikhil', 'Geet']
+const EMPLOYEE_NAMES = ['Carla', 'Anoushka', 'Chloe', 'Medina', 'Jessica', 'Parul', 'Nikhil', 'Geet']
 const OTHER_OPTION = '__other__'
 
 function getEmployeeSelection(value) {

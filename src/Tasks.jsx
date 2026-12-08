@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useAuth } from './useAuth'
 
-const EMPLOYEE_NAMES = ['Carla', 'Anoushka', 'Chloe', 'Medina', 'Parul', 'Nikhil', 'Geet']
+const EMPLOYEE_NAMES = ['Carla', 'Anoushka', 'Chloe', 'Medina', 'Jessica', 'Parul', 'Nikhil', 'Geet']
 const OTHER_OPTION = '__other__'
 
 function getEmployeeSelection(value) {

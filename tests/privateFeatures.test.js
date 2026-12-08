@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const AUTHORIZED_NAMES = ['Geet', 'Nikhil', 'Parul']
-const SHARED_EMPLOYEE_NAMES = ['Carla', 'Anoushka', 'Chloe', 'Medina']
+const SHARED_EMPLOYEE_NAMES = ['Carla', 'Anoushka', 'Chloe', 'Medina', 'Jessica']
 
 function isAuthorizedPrivateUser(name) {
   return AUTHORIZED_NAMES.includes(name)
@@ -485,7 +485,7 @@ test('9. Logout Integrity - Preserves state on failure, clears completely on suc
 })
 
 test('10. Shared Team Workflows - Shared handoffs and tasks remain unchanged and accessible without login', () => {
-  const SHARED_STAFF = ['Carla', 'Anoushka', 'Chloe', 'Medina']
+  const SHARED_STAFF = ['Carla', 'Anoushka', 'Chloe', 'Medina', 'Jessica']
 
   function canCreateSharedTask({ authorName, isPrivate }) {
     if (isPrivate) {
